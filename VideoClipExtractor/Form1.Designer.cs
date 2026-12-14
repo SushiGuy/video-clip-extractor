@@ -43,6 +43,8 @@
             this.buttonClear = new System.Windows.Forms.Button();
             this.labelOutputLengthLabel = new System.Windows.Forms.Label();
             this.labelOutputLength = new System.Windows.Forms.Label();
+            this.labelFileTypesSupported = new System.Windows.Forms.Label();
+            this.textBoxFileDetails = new System.Windows.Forms.TextBox();
             this.SuspendLayout();
             // 
             // openFileDialog1
@@ -70,24 +72,24 @@
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(41, 96);
+            this.label2.Location = new System.Drawing.Point(47, 115);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(53, 13);
+            this.label2.Size = new System.Drawing.Size(47, 13);
             this.label2.TabIndex = 2;
-            this.label2.Text = "Time from";
+            this.label2.Text = "Clip start";
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(52, 122);
+            this.label3.Location = new System.Drawing.Point(49, 141);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(42, 13);
+            this.label3.Size = new System.Drawing.Size(45, 13);
             this.label3.TabIndex = 3;
-            this.label3.Text = "Time to";
+            this.label3.Text = "Clip end";
             // 
             // textBoxFrom
             // 
-            this.textBoxFrom.Location = new System.Drawing.Point(100, 93);
+            this.textBoxFrom.Location = new System.Drawing.Point(100, 112);
             this.textBoxFrom.Name = "textBoxFrom";
             this.textBoxFrom.Size = new System.Drawing.Size(100, 20);
             this.textBoxFrom.TabIndex = 4;
@@ -96,7 +98,7 @@
             // 
             // textBoxTo
             // 
-            this.textBoxTo.Location = new System.Drawing.Point(100, 119);
+            this.textBoxTo.Location = new System.Drawing.Point(100, 138);
             this.textBoxTo.Name = "textBoxTo";
             this.textBoxTo.Size = new System.Drawing.Size(100, 20);
             this.textBoxTo.TabIndex = 5;
@@ -125,16 +127,16 @@
             // label5
             // 
             this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(206, 96);
+            this.label5.Location = new System.Drawing.Point(206, 115);
             this.label5.Name = "label5";
             this.label5.Size = new System.Drawing.Size(155, 13);
             this.label5.TabIndex = 8;
-            this.label5.Text = "e.g. \"00:03:17\" for 3m17s mark";
+            this.label5.Text = "e.g. \"00:03:17\" for 3 min17 sec";
             // 
             // labelOutputFileLabel
             // 
             this.labelOutputFileLabel.AutoSize = true;
-            this.labelOutputFileLabel.Location = new System.Drawing.Point(39, 150);
+            this.labelOutputFileLabel.Location = new System.Drawing.Point(39, 169);
             this.labelOutputFileLabel.Name = "labelOutputFileLabel";
             this.labelOutputFileLabel.Size = new System.Drawing.Size(55, 13);
             this.labelOutputFileLabel.TabIndex = 9;
@@ -143,7 +145,7 @@
             // labelOutputFile
             // 
             this.labelOutputFile.AutoSize = true;
-            this.labelOutputFile.Location = new System.Drawing.Point(97, 150);
+            this.labelOutputFile.Location = new System.Drawing.Point(97, 169);
             this.labelOutputFile.Name = "labelOutputFile";
             this.labelOutputFile.Size = new System.Drawing.Size(59, 13);
             this.labelOutputFile.TabIndex = 10;
@@ -162,7 +164,7 @@
             // labelOutputLengthLabel
             // 
             this.labelOutputLengthLabel.AutoSize = true;
-            this.labelOutputLengthLabel.Location = new System.Drawing.Point(23, 172);
+            this.labelOutputLengthLabel.Location = new System.Drawing.Point(23, 191);
             this.labelOutputLengthLabel.Name = "labelOutputLengthLabel";
             this.labelOutputLengthLabel.Size = new System.Drawing.Size(71, 13);
             this.labelOutputLengthLabel.TabIndex = 12;
@@ -171,17 +173,36 @@
             // labelOutputLength
             // 
             this.labelOutputLength.AutoSize = true;
-            this.labelOutputLength.Location = new System.Drawing.Point(97, 172);
+            this.labelOutputLength.Location = new System.Drawing.Point(97, 191);
             this.labelOutputLength.Name = "labelOutputLength";
             this.labelOutputLength.Size = new System.Drawing.Size(75, 13);
             this.labelOutputLength.TabIndex = 13;
             this.labelOutputLength.Text = "[output length]";
             // 
+            // labelFileTypesSupported
+            // 
+            this.labelFileTypesSupported.AutoSize = true;
+            this.labelFileTypesSupported.Location = new System.Drawing.Point(173, 66);
+            this.labelFileTypesSupported.Name = "labelFileTypesSupported";
+            this.labelFileTypesSupported.Size = new System.Drawing.Size(57, 13);
+            this.labelFileTypesSupported.TabIndex = 15;
+            this.labelFileTypesSupported.Text = "File types: ";
+            // 
+            // textBoxFileDetails
+            // 
+            this.textBoxFileDetails.Location = new System.Drawing.Point(209, 141);
+            this.textBoxFileDetails.Multiline = true;
+            this.textBoxFileDetails.Name = "textBoxFileDetails";
+            this.textBoxFileDetails.Size = new System.Drawing.Size(336, 158);
+            this.textBoxFileDetails.TabIndex = 16;
+            // 
             // Form1
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(572, 228);
+            this.ClientSize = new System.Drawing.Size(572, 311);
+            this.Controls.Add(this.textBoxFileDetails);
+            this.Controls.Add(this.labelFileTypesSupported);
             this.Controls.Add(this.labelOutputLength);
             this.Controls.Add(this.labelOutputLengthLabel);
             this.Controls.Add(this.buttonClear);
@@ -220,6 +241,8 @@
         private System.Windows.Forms.Button buttonClear;
         private System.Windows.Forms.Label labelOutputLengthLabel;
         private System.Windows.Forms.Label labelOutputLength;
+        private System.Windows.Forms.Label labelFileTypesSupported;
+        private System.Windows.Forms.TextBox textBoxFileDetails;
     }
 }
 
